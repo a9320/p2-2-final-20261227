@@ -1,0 +1,123 @@
+{
+  "schema": "real_model_reference/artifact_manifest/1",
+  "generated_at": "2026-12-27",
+  "note": "原件（原始 run_record*.json / stdout / report artifacts）在仓外受控目录 ic27-tmp/demo-run-20261226-{real,volc}/；本目录只放脱敏副本与派生证据；报告产物与 stdout 随 P2-2 终审证据包提供。sha256 为本清单生成时刻的值。",
+  "runs": {
+    "qiniu": {
+      "artifacts": {
+        "report.json": {
+          "bytes": 76570,
+          "sha256": "feb17450e9b02e009a0ccd073d0cfc48ee917742ea1bde6b7155071d99661d51"
+        },
+        "report.html": {
+          "bytes": 25183,
+          "sha256": "7ff07acd998dc3a160691e52ad3e49dcaf6f779f27dfaaeb8205edd92cf78c96"
+        },
+        "report.md": {
+          "bytes": 21084,
+          "sha256": "0148a302419f79350e0fbbef9d9804c4b8f5217a10f66722039850b1f745e217"
+        },
+        "report.sarif": {
+          "bytes": 12758,
+          "sha256": "9ab85cb9a2a15766e1bfb7ad91c03b5d3774eb4b28eb801d71782569e7e7a379"
+        },
+        "summary.json": {
+          "bytes": 620,
+          "sha256": "e3e419db8f1283f2f33dd3ee3c40d8593247febad6b98a7aa136a5e9bf561227"
+        }
+      },
+      "stdout": {
+        "file": "real-stdout.txt",
+        "bytes": 71615,
+        "sha256": "cb7c3525cbda4abe2cac4f6d2eaa6c60e31968acd4035fc42faa63b1677c934b"
+      },
+      "origin_dir_outside_repo": "ic27-tmp/demo-run-20261226-real"
+    },
+    "deepseek": {
+      "artifacts": {
+        "report.json": {
+          "bytes": 111521,
+          "sha256": "a7ab6997d49f4311dea220e6276d275c8f0990a316403a5a2c557275052d3595"
+        },
+        "report.html": {
+          "bytes": 47416,
+          "sha256": "c9fd9e3b7199b4404faf37125fd64aa8ad2ad7924153885331fc6af615566083"
+        },
+        "report.md": {
+          "bytes": 42456,
+          "sha256": "ea5621b5c196cef0e8ee3f7b3110d83f5d5c3e88538faabbb422b3c791146f0a"
+        },
+        "report.sarif": {
+          "bytes": 24132,
+          "sha256": "4f128a6c108bf5ae024d2de56f0e8f0225667b63dc265d7eee2eb010c0667ac0"
+        },
+        "summary.json": {
+          "bytes": 562,
+          "sha256": "9f7e501f7d785bdba868d019359c088bff460e6da54f435e847fec791e03b4c2"
+        }
+      },
+      "stdout": {
+        "file": "real-stdout-ds.txt",
+        "bytes": 163774,
+        "sha256": "b804a7a09267553b1e3e2a19c6630a97cf38509acb75153d8adb082509ae7658"
+      },
+      "origin_dir_outside_repo": "ic27-tmp/demo-run-20261226-volc"
+    },
+    "kimi": {
+      "artifacts": {
+        "report.json": {
+          "bytes": 125323,
+          "sha256": "1a9e0bdcd048a02d4b269e0b1db8763db4f67c02baff3d865bb8b48c2ca9d62e"
+        },
+        "report.html": {
+          "bytes": 59180,
+          "sha256": "5fa1f61ab5cbafc3d6fa4227af10a3aeb4a73b0015d14117bae137fecf3eb651"
+        },
+        "report.md": {
+          "bytes": 53594,
+          "sha256": "1e133215087f468ac71baa26971b0179541bced462c001888a796c0ded07e140"
+        },
+        "report.sarif": {
+          "bytes": 26996,
+          "sha256": "3a860bb225ae1ef7a06ebf48e8b7ce770d9325afe067c38f5239ffb7da2f735c"
+        },
+        "summary.json": {
+          "bytes": 562,
+          "sha256": "008a6ea4a34305cf2e2cc8a4f8d01daa0b04555de4c390d270e9d1035f80f5a0"
+        }
+      },
+      "stdout": {
+        "file": "real-stdout-kimi.txt",
+        "bytes": 268671,
+        "sha256": "fc488cd36fbf39ab3211b61a7135dcc38464d2659f046bfd9723c223df610055"
+      },
+      "origin_dir_outside_repo": "ic27-tmp/demo-run-20261226-volc"
+    }
+  },
+  "derived_evidence_in_repo": {
+    "run_qiniu.json": {
+      "bytes": 3458,
+      "sha256": "ae9357e08c2dcfec3e630daa0487ee15a750ddbfc7872ed6a73abd90e2fd32a7"
+    },
+    "run_deepseek.json": {
+      "bytes": 3484,
+      "sha256": "182c8305d133940a96eea896d634a16aa4ad84d22133fb1688669622eb2f374d"
+    },
+    "run_kimi.json": {
+      "bytes": 3457,
+      "sha256": "9b19146aa2f5a5106c99873fce6dd5b71ed3dba6cea9ddd1ef8fc725ac5796cf"
+    },
+    "findings_traceability.csv": {
+      "bytes": 10789,
+      "sha256": "88244899f68e4c83f0ea10eb17cacdfa0bd44e3e5e5f2cc9b281ef17302e8e75"
+    },
+    "degradation_analysis.md": {
+      "bytes": 9690,
+      "sha256": "608806109904f0b49c056c257b3b5387c2de75712853ecc6c2fa8b4021939f55"
+    },
+    "README.md": {
+      "bytes": 9878,
+      "sha256": "5e87be4e620740d25412ac8dc18e8ba65c17c781169921d53d15e4076ac0177e"
+    }
+  }
+}
