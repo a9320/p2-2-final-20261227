@@ -1,0 +1,79 @@
+test_completed_tool_not_interrupted (tests.test_journal_resume.TestCrashRecovery.test_completed_tool_not_interrupted) ... ok
+test_requested_without_settled_is_unknown (tests.test_journal_resume.TestCrashRecovery.test_requested_without_settled_is_unknown) ... ok
+test_run_persisted_is_unique_completion (tests.test_journal_resume.TestCrashRecovery.test_run_persisted_is_unique_completion) ... ok
+test_settled_call_not_unknown (tests.test_journal_resume.TestCrashRecovery.test_settled_call_not_unknown) ... ok
+test_tool_started_without_completed_is_interrupted (tests.test_journal_resume.TestCrashRecovery.test_tool_started_without_completed_is_interrupted) ... ok
+test_all_ten_events_appendable (tests.test_journal_resume.TestJournalEvents.test_all_ten_events_appendable) ... ok
+test_append_invalid_event_rejected (tests.test_journal_resume.TestJournalEvents.test_append_invalid_event_rejected) ... ok
+test_append_valid_event (tests.test_journal_resume.TestJournalEvents.test_append_valid_event) ... ok
+test_ten_events_defined (tests.test_journal_resume.TestJournalEvents.test_ten_events_defined) ... ok
+test_recover_empty_run (tests.test_journal_resume.TestResumeState.test_recover_empty_run) ... ok
+test_recover_returns_new_shape (tests.test_journal_resume.TestResumeState.test_recover_returns_new_shape)
+M-1：recover 返回 R3 §4.7 形状。 ... ok
+test_recover_view_separate (tests.test_journal_resume.TestResumeState.test_recover_view_separate)
+辅助视图 RecoveryView 独立于 ResumeState。 ... ok
+test_resume_default_disabled (tests.test_journal_resume.TestResumeState.test_resume_default_disabled) ... ok
+test_resume_state_completed_stages_shape (tests.test_journal_resume.TestResumeState.test_resume_state_completed_stages_shape) ... ok
+test_resume_state_shape (tests.test_journal_resume.TestResumeState.test_resume_state_shape)
+M-1：ResumeState 形状照 R3 §4.7。 ... ok
+test_reopen_continues_seq (tests.test_journal_resume.TestSeqContinuation.test_reopen_continues_seq)
+M-2：重开后 seq 续号，不归 1。 ... ok
+test_append_calls_fsync (tests.test_journal_resume.TestWriteAheadFsync.test_append_calls_fsync)
+M5：append(model_call_requested) 期间调用 os.fsync。 ... ok
+test_fsync_not_called_without_append (tests.test_journal_resume.TestWriteAheadFsync.test_fsync_not_called_without_append)
+负控：不 append 时不调 fsync。 ... ok
+test_tool_call_started_calls_fsync (tests.test_journal_resume.TestWriteAheadFsync.test_tool_call_started_calls_fsync)
+M5：append(tool_call_started) 期间调用 os.fsync。 ... ok
+test_zero_budget_rejects (tests.test_model_gateway_ledger.TestBudgetCheck.test_zero_budget_rejects) ... ok
+test_no_limit_means_unlimited (tests.test_model_gateway_ledger.TestF2Capacity.test_no_limit_means_unlimited) ... ok
+test_old_records_preserved_on_reject (tests.test_model_gateway_ledger.TestF2Capacity.test_old_records_preserved_on_reject) ... ok
+test_quota_exhausted_rejects (tests.test_model_gateway_ledger.TestF2Capacity.test_quota_exhausted_rejects) ... ok
+test_unknown_records_preserved (tests.test_model_gateway_ledger.TestF2Capacity.test_unknown_records_preserved) ... ok
+test_model_call_unknown_constant (tests.test_model_gateway_ledger.TestF3DegradedReason.test_model_call_unknown_constant) ... ok
+test_unknown_maps_to_model_call_unknown (tests.test_model_gateway_ledger.TestF3DegradedReason.test_unknown_maps_to_model_call_unknown)
+三情形统一映射到 MODEL_CALL_UNKNOWN（经 journal 报告层验证）。 ... ok
+test_port_unavailable (tests.test_model_gateway_ledger.TestFaultInjection.test_port_unavailable) ... ok
+test_quota_exceeded (tests.test_model_gateway_ledger.TestFaultInjection.test_quota_exceeded) ... ok
+test_rate_limited (tests.test_model_gateway_ledger.TestFaultInjection.test_rate_limited) ... ok
+test_response_lost_is_unknown (tests.test_model_gateway_ledger.TestFaultInjection.test_response_lost_is_unknown) ... ok
+test_structured_output_invalid (tests.test_model_gateway_ledger.TestFaultInjection.test_structured_output_invalid) ... ok
+test_timeout_is_unknown (tests.test_model_gateway_ledger.TestFaultInjection.test_timeout_is_unknown) ... ok
+test_unknown_not_retried_automatically (tests.test_model_gateway_ledger.TestFaultInjection.test_unknown_not_retried_automatically)
+UNKNOWN 后再调（同 request_id）是新 attempt，不是自动重发。 ... ok
+test_deterministic_response (tests.test_model_gateway_ledger.TestLedgerFields.test_deterministic_response) ... ok
+test_requested_fields (tests.test_model_gateway_ledger.TestLedgerFields.test_requested_fields) ... ok
+test_ledger_one_entry_per_attempt (tests.test_model_gateway_ledger.TestThreeIdentities.test_ledger_one_entry_per_attempt) ... ok
+test_operation_id_unique_per_attempt (tests.test_model_gateway_ledger.TestThreeIdentities.test_operation_id_unique_per_attempt) ... ok
+test_request_id_stable_across_attempts (tests.test_model_gateway_ledger.TestThreeIdentities.test_request_id_stable_across_attempts) ... ok
+test_content_hash_excludes_parent_evidence_ids (tests.test_evidence_bridge.TestContentHash.test_content_hash_excludes_parent_evidence_ids) ... ok
+test_content_hash_excludes_summary (tests.test_evidence_bridge.TestContentHash.test_content_hash_excludes_summary) ... ok
+test_rebuild_consistent (tests.test_evidence_bridge.TestCrashRestart.test_rebuild_consistent)
+崩溃重启后索引与产物哈希一致。 ... ok
+test_missing_parent_rejected (tests.test_evidence_bridge.TestDagParentRefs.test_missing_parent_rejected) ... ok
+test_valid_parent_refs (tests.test_evidence_bridge.TestDagParentRefs.test_valid_parent_refs) ... ok
+test_different_kinds_different_op_ids (tests.test_evidence_bridge.TestIdempotency.test_different_kinds_different_op_ids) ... ok
+test_replay_same_operation_id_no_duplicate (tests.test_evidence_bridge.TestIdempotency.test_replay_same_operation_id_no_duplicate) ... ok
+test_a0_id (tests.test_evidence_bridge.TestStableIds.test_a0_id) ... ok
+test_attack_chain_id (tests.test_evidence_bridge.TestStableIds.test_attack_chain_id) ... ok
+test_final_report_id (tests.test_evidence_bridge.TestStableIds.test_final_report_id) ... ok
+test_hypothesis_id (tests.test_evidence_bridge.TestStableIds.test_hypothesis_id) ... ok
+test_node_error_id (tests.test_evidence_bridge.TestStableIds.test_node_error_id) ... ok
+test_tool_call_id (tests.test_evidence_bridge.TestStableIds.test_tool_call_id) ... ok
+test_verification_id (tests.test_evidence_bridge.TestStableIds.test_verification_id) ... ok
+test_conflict_error_fields (tests.test_evidence_store_conflict.TestConflictDetection.test_conflict_error_fields) ... ok
+test_different_content_raises_conflict (tests.test_evidence_store_conflict.TestConflictDetection.test_different_content_raises_conflict) ... ok
+test_legacy_audit_includes_op_id_and_kind (tests.test_evidence_store_conflict.TestConflictDetection.test_legacy_audit_includes_op_id_and_kind) ... ok
+test_legacy_row_no_hash_returns_existing (tests.test_evidence_store_conflict.TestConflictDetection.test_legacy_row_no_hash_returns_existing)
+历史行缺 content_sha256 → 保持现状返回既有行 + audit。 ... ok
+test_new_item_missing_content_sha256_rejected (tests.test_evidence_store_conflict.TestConflictDetection.test_new_item_missing_content_sha256_rejected) ... ok
+test_same_content_idempotent (tests.test_evidence_store_conflict.TestConflictDetection.test_same_content_idempotent) ... ok
+test_different_kinds_not_conflict (tests.test_evidence_store_conflict.TestExistingBehaviorUnchanged.test_different_kinds_not_conflict) ... ok
+test_first_append_no_op_id (tests.test_evidence_store_conflict.TestExistingBehaviorUnchanged.test_first_append_no_op_id) ... ok
+test_parent_ids_change_no_conflict (tests.test_evidence_store_conflict.TestSummaryNotInHash.test_parent_ids_change_no_conflict) ... ok
+test_summary_change_no_conflict (tests.test_evidence_store_conflict.TestSummaryNotInHash.test_summary_change_no_conflict)
+summary 变化不触发冲突（不参与内容哈希）。 ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 0.228s
+
+OK
