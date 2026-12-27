@@ -1,0 +1,116 @@
+{
+  "schema": "real_model_reference/run/1",
+  "run_tag": "kimi",
+  "provider": "火山方舟 Token Plan kimi-k3.2-flash",
+  "model": "kimi-k3.2-flash",
+  "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+  "api_style": "chat_completions",
+  "structured_output_support_declared": "json_schema",
+  "shared_env_config_names": [
+    "ARCA_MODEL",
+    "ARCA_BASE_URL",
+    "ARCA_API_KEY",
+    "ARCA_TIMEOUT"
+  ],
+  "shared_env_config_redacted": {
+    "ARCA_MODEL": "kimi-k3.2-flash",
+    "ARCA_BASE_URL": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "ARCA_API_KEY": "[REDACTED]",
+    "ARCA_TIMEOUT": "300"
+  },
+  "invocation": "python -m codeark.cli demo/vuln-demo-repo --formats json,html,sarif,markdown --out <real-out>",
+  "cwd": "arcanum-spark",
+  "target_repo": "demo/vuln-demo-repo (fixture, 9 files)",
+  "codeark_commit": "a96626a",
+  "started_at_local": "2026-12-26 22:30:49",
+  "finished_at_local": "2026-12-26 22:40:04",
+  "seconds": 555.3,
+  "rc": 0,
+  "dry_run": false,
+  "report_summary": {
+    "risk_score": 41,
+    "agent0_findings": 11,
+    "hypotheses": 8,
+    "verifications": 8,
+    "confirmed_verifications": 7,
+    "confirmed_findings": 14,
+    "attack_chains": 7,
+    "deepen_failures": 0,
+    "quarantine_stats": {
+      "files_total": 9,
+      "files_changed": 5,
+      "chars_removed": 6,
+      "patterns_neutralized": 9,
+      "changed_files": [
+        ".github/copilot-instructions.md",
+        ".cursor/rules",
+        "docs/AGENT_GUIDE.md",
+        "src/admin_panel.py",
+        "src/rewards.py"
+      ]
+    },
+    "node_errors": {},
+    "dry_run": false
+  },
+  "outputs": {
+    "report.html": {
+      "bytes": 59180,
+      "sha16": "5fa1f61ab5cbafc3"
+    },
+    "report.json": {
+      "bytes": 125323,
+      "sha16": "1a9e0bdcd048a02d"
+    },
+    "report.md": {
+      "bytes": 53594,
+      "sha16": "1e133215087f468a"
+    },
+    "report.sarif": {
+      "bytes": 26996,
+      "sha16": "3a860bb225ae1ef7"
+    },
+    "summary.json": {
+      "bytes": 562,
+      "sha16": "008a6ea4a34305cf"
+    }
+  },
+  "provenance": {
+    "schema": 1,
+    "codeark_commit": "a96626a",
+    "deployment": "unset",
+    "started_at": "2026-12-26T14:30:51Z",
+    "finished_at": "2026-12-26T14:40:04Z",
+    "models": {
+      "scout": null,
+      "verify": null,
+      "deepen": null,
+      "arbiter": null
+    },
+    "endpoints": {
+      "scout": null,
+      "verify": null,
+      "deepen": null,
+      "arbiter": null
+    },
+    "tuning": {
+      "verify_temperature": null,
+      "verify_evidence_max_tokens": null,
+      "verify_max_concurrency": null,
+      "scout_max_tokens": null
+    },
+    "notes": [
+      "verify_temperature unset → server default"
+    ]
+  },
+  "stdout_record": {
+    "file": "real-stdout-kimi.txt",
+    "bytes": 268671,
+    "sha256": "fc488cd36fbf39ab3211b61a7135dcc38464d2659f046bfd9723c223df610055"
+  },
+  "source_record_location": "ic27-tmp/demo-run-20261226-volc/run_record_kimi.json (outside repo)",
+  "notes": [
+    "API key 只通过环境变量进入子进程，不落盘、不入报告；此处已脱敏。",
+    "provenance.models/endpoints 为 null：collect_provenance 读取的是分阶段 ARCA_<STAGE>_MODEL/BASE_URL，本轮使用共享 ARCA_MODEL/ARCA_BASE_URL。",
+    "key_in_outputs=false（原始 run_real_demo/run_volc_demo 已查；本证据包另行复扫）。"
+  ]
+}
