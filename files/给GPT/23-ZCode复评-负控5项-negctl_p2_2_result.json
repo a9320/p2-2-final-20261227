@@ -1,0 +1,47 @@
+[
+  {
+    "tag": "NC1_M11_conflict_removed",
+    "module": "tests.test_evidence_store_conflict",
+    "rc": 1,
+    "tail": [
+      "Ran 10 tests in 0.048s",
+      "FAILED (failures=2)"
+    ]
+  },
+  {
+    "tag": "NC2_F2_cap_removed",
+    "module": "tests.test_model_gateway_ledger",
+    "rc": 1,
+    "tail": [
+      "Ran 19 tests in 0.006s",
+      "FAILED (failures=3)"
+    ]
+  },
+  {
+    "tag": "NC3_UNKNOWN_billing_removed",
+    "module": "tests.test_model_gateway_ledger",
+    "rc": 1,
+    "tail": [
+      "Ran 19 tests in 0.006s",
+      "FAILED (failures=2)"
+    ]
+  },
+  {
+    "tag": "NC4_fsync_removed",
+    "module": "tests.test_journal_resume",
+    "rc": 1,
+    "tail": [
+      "Ran 19 tests in 0.241s",
+      "FAILED (errors=2)"
+    ]
+  },
+  {
+    "tag": "NC5_writeahead_broken",
+    "module": "tests.test_journal_resume",
+    "rc": 1,
+    "tail": [
+      "Ran 19 tests in 0.143s",
+      "FAILED (errors=2)"
+    ]
+  }
+]
