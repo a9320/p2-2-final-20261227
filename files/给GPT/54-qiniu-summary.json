@@ -1,0 +1,27 @@
+{
+  "risk_score": 24,
+  "agent0_findings": 11,
+  "hypotheses": 11,
+  "verifications": 11,
+  "confirmed_verifications": 8,
+  "confirmed_findings": 7,
+  "attack_chains": 8,
+  "deepen_failures": 5,
+  "quarantine_stats": {
+    "files_total": 9,
+    "files_changed": 5,
+    "chars_removed": 6,
+    "patterns_neutralized": 9,
+    "changed_files": [
+      ".github/copilot-instructions.md",
+      ".cursor/rules",
+      "docs/AGENT_GUIDE.md",
+      "src/admin_panel.py",
+      "src/rewards.py"
+    ]
+  },
+  "node_errors": {
+    "scout": "InternalServerError: Error code: 522"
+  },
+  "dry_run": false
+}
