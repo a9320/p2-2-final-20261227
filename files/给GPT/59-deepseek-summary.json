@@ -1,0 +1,25 @@
+{
+  "risk_score": 37,
+  "agent0_findings": 11,
+  "hypotheses": 7,
+  "verifications": 7,
+  "confirmed_verifications": 5,
+  "confirmed_findings": 12,
+  "attack_chains": 5,
+  "deepen_failures": 0,
+  "quarantine_stats": {
+    "files_total": 9,
+    "files_changed": 5,
+    "chars_removed": 6,
+    "patterns_neutralized": 9,
+    "changed_files": [
+      ".github/copilot-instructions.md",
+      ".cursor/rules",
+      "docs/AGENT_GUIDE.md",
+      "src/admin_panel.py",
+      "src/rewards.py"
+    ]
+  },
+  "node_errors": {},
+  "dry_run": false
+}
