@@ -1,0 +1,17 @@
+{
+  "before_files": 74,
+  "sentinel_before": false,
+  "targeted_rc": 0,
+  "full_rc": 0,
+  "verify_rc": 0,
+  "sentinel_after_full": "removed",
+  "sentinel_after_verify": "removed",
+  "changed": [],
+  "added": [],
+  "missing": [],
+  "log": [
+    "sentinel removed after confirming no test procs",
+    "sentinel removed after confirming no test procs"
+  ],
+  "after_files": 74
+}
