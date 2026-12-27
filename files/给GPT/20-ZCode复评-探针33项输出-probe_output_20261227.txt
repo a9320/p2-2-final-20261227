@@ -1,0 +1,35 @@
+PASS F1.AnalysisRequest_no_stage_models
+PASS F1.to_dict_no_stage_models
+PASS F1.ConfigSnapshot_stage_models
+PASS C1.lang
+PASS C1.stage_timeouts
+PASS F2.max_model_calls_per_run | default=0
+PASS F3.MODEL_CALL_UNKNOWN_value | model_call_unknown
+PASS F5.JOURNAL_EVENTS_10_exact | len=10
+PASS F4.ToolCallRecord_10_fields | ['tool_call_id', 'stage', 'tool', 'hypothesis_id', 'args_digest', 'result_sha256', 'output_bytes', 'truncated', 'elapsed
+PASS F4.ToolPort.execute_returns_ToolCallRecord | <class 'agent.analysis.contracts.ToolCallRecord'>
+PASS F2.cap_rejects_3rd
+PASS F2.default_0_unlimited_current_behavior | call_count=3 (0=unlimited)
+PASS J.invalid_event_rejected
+PASS J.append_calls_fsync | 1
+PASS J.ResumeState_matches_R3_shape | actual=['completed_stages', 'journal_ref', 'model_calls', 'run_id', 'tool_calls']
+PASS J.journal_ref_sha256 | analysis_runs\r1\journal.jsonl
+PASS J.resume_model_calls_settled_flag | 1
+PASS J.resume_tool_calls_completed_flag | 1
+PASS J.view_unknown
+PASS J.view_interrupted
+PASS J.view_run_persisted_false
+PASS J.reopen_seq_continues | seqs=[1, 2, 3]
+PASS J.view_run_persisted_true
+PASS B.idempotent_in_bridge
+PASS B.op_id_format | r1:analysis_run:RUN
+PASS B.stable_ids
+PASS B.missing_parent_raises
+PASS M11.same_hash_idempotent
+PASS M11.diff_hash_conflict_fields
+PASS M11.hit_missing_incoming_hash_rejected
+PASS M11.legacy_row_returns_existing
+PASS M11.first_write_no_hash_allowed(D-1)
+PASS IMP.evidence_bridge_no_evidence_store | ['__future__', 'hashlib', 'typing', 'agent.analysis.contracts']
+
+PROBE TOTAL 33 PASS 33 FAIL 0
