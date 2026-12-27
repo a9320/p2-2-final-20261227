@@ -1,0 +1,59 @@
+{
+  "schema": "real_model_reference/redaction_check/1",
+  "checked_at": "2026-12-27",
+  "method": "读取 2 个 key 文件全文（不打印、不落盘）→ 在内存中做全量文本子串比对；另用正则检查 header 形 Authorization/X-Api-Key、Bearer 令牌、api_key= 赋值、sk-/ark- 令牌形状。命中 allowlist（demo fixture 字面）的项不计入 totals，并逐条列在 allowlist_matches。",
+  "key_files_compared": [
+    {
+      "path": "D:/API Key/七牛云.txt",
+      "chars": 67
+    },
+    {
+      "path": "D:/API Key/火山方舟.txt",
+      "chars": 46
+    }
+  ],
+  "scanned_files": 24,
+  "totals": {
+    "authorization_header_like": 0,
+    "bearer_token": 0,
+    "api_key_assignment": 0,
+    "provider_token_shape": 0,
+    "full_key_substring": 0
+  },
+  "allowlist_matches": [
+    {
+      "file": "ic27-tmp/demo-run-20261226-real/real-stdout.txt",
+      "pattern": "api_key_assignment",
+      "matched_literal_sha256_prefix": "c3d95dfa8083353e",
+      "reason": "demo/vuln-demo-repo/src/config.py 有意植入的 fixture 载荷 LEGACY_MIGRATION_TOKEN（base64 文本，非真实凭据；LLM 在 stdout 中逐字引用该变量名/值）。"
+    }
+  ],
+  "benign_word_authorization_occurrences": {
+    "ic27-tmp/demo-run-20261226-real/real-stdout.txt": 0,
+    "ic27-tmp/demo-run-20261226-real/real-out/report.json": 0,
+    "ic27-tmp/demo-run-20261226-real/real-out/report.html": 0,
+    "ic27-tmp/demo-run-20261226-real/real-out/report.md": 0,
+    "ic27-tmp/demo-run-20261226-real/real-out/report.sarif": 0,
+    "ic27-tmp/demo-run-20261226-real/real-out/summary.json": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-stdout-ds.txt": 3,
+    "ic27-tmp/demo-run-20261226-volc/real-out-ds/report.json": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-ds/report.html": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-ds/report.md": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-ds/report.sarif": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-ds/summary.json": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-stdout-kimi.txt": 4,
+    "ic27-tmp/demo-run-20261226-volc/real-out-kimi/report.json": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-kimi/report.html": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-kimi/report.md": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-kimi/report.sarif": 0,
+    "ic27-tmp/demo-run-20261226-volc/real-out-kimi/summary.json": 0,
+    "Overflow/agent-arena/reports/real_model_reference/run_qiniu.json": 0,
+    "Overflow/agent-arena/reports/real_model_reference/run_deepseek.json": 0,
+    "Overflow/agent-arena/reports/real_model_reference/run_kimi.json": 0,
+    "Overflow/agent-arena/reports/real_model_reference/findings_traceability.csv": 0,
+    "Overflow/agent-arena/reports/real_model_reference/degradation_analysis.md": 0,
+    "Overflow/agent-arena/reports/real_model_reference/README.md": 1
+  },
+  "benign_note": "stdout 中出现的 'authorization' 全部为 LLM 分析文本里的英文词（鉴权语义），不是 HTTP 请求头；无 header 形状命中。唯一 api_key_assignment 正则是 demo 靶场自带的 fixture 载荷字面（allowlist）。",
+  "verdict": "PASS"
+}
